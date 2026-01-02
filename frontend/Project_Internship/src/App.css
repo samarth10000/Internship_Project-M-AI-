@@ -1,0 +1,9 @@
+.btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: #f3f4f6;
+  font-weight: 500;
+}
+.btn:hover {
+  background: #e5e7eb;
+}

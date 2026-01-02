@@ -1,0 +1,15 @@
+# dependencies
+node_modules
+
+# env files
+.env
+
+# builds
+dist
+build
+.vite
+
+# OS
+.DS_Store
+
+backend/src/uploads
