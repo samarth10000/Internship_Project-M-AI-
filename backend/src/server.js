@@ -5,6 +5,7 @@ import cors from "cors";
 import authRoutes from "./routes/auth.routes.js";
 import blogRoutes from "./routes/blog.routes.js";
 import adminRoutes from "./routes/admin.routes.js";
+import userRoutes from "./routes/user.routes.js";
 import errorMiddleware from "./middlewares/error.middleware.js";
 
 const app = express();
@@ -29,13 +30,16 @@ app.get("/", (req, res) => {
   res.json({ message: "API is running 🚀" });
 });
 
-// User Auth Routes
+// Auth
 app.use("/api/auth", authRoutes);
 
-// Blog Routes
+// User Profile
+app.use("/api/user", userRoutes);
+
+// Blogs
 app.use("/api/blogs", blogRoutes);
 
-// Admin Routes
+// Admin
 app.use("/api/admin", adminRoutes);
 
 /* -------------------- Error Handler -------------------- */
@@ -43,5 +47,5 @@ app.use(errorMiddleware);
 
 /* -------------------- Server -------------------- */
 app.listen(PORT, () => {
-  console.log(`Server running on  http://localhost:${PORT}`);
+  console.log(`Server running on http://localhost:${PORT}`);
 });

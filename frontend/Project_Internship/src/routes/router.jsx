@@ -31,6 +31,7 @@ import Working from "../Components/HowWorking";
 import IntegrationTools from "../Components/Integration";
 import PricingPlan from "../Components/Pricing";
 import Slider from "../Components/Slider";
+import UserProfile from "../Components/UserProfile";
 
 function Home() {
   return (
@@ -54,6 +55,10 @@ const router = createBrowserRouter([
       { path: "/", element: <Home /> },
       { path: "/about", element: <AboutUs /> },
       { path: "/contact", element: <ContactSupport /> },
+      {
+        path: "/profile",
+        element: <UserProfile />,
+      },
 
       {
         element: <ProtectedRoute />,
